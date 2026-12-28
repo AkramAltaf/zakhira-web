@@ -1,3 +1,9 @@
+import Login from "./pages/Login";
+
 export default function Home() {
-  return <main />;
+  return (
+    <main>
+      <Login />
+    </main>
+  );
 }
